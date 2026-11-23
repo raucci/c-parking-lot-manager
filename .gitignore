@@ -1,7 +1,14 @@
-﻿################################################################################
-# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
-################################################################################
+﻿# Visual Studio / Code::Blocks / C build artifacts
+.vs/
+bin/
+obj/
+*.exe
+*.o
+*.depend
+*.layout
+*.bin
 
-/.vs/Projeto-AP_Grupo/FileContentIndex
-/.vs/Projeto-AP_Grupo
-/.vs
+# OS / Editor
+Thumbs.db
+.DS_Store
+.vscode/
