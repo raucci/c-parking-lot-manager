@@ -1,6 +1,6 @@
 # Multi-Floor Parking Lot Manager (C)
 
-Modular parking lot management system written in **C** for **Algorithms & Programming (*Algoritmia e Programação*)** at **ESTGV — Polytechnic Institute of Viseu (IPV)**.
+Modular parking lot management system written in **C** for **Algorithms & Programming (*Algoritmia e Programação*)** at **ESTGV — Polytechnic University of Viseu (UPV)**.
 
 **Authors:** Luca Ferreira Raucci (`32269`), Bruno, Afonso, and Samuel *(archived from the original team repository)*
 
