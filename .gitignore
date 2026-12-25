@@ -1,0 +1,14 @@
+﻿# Visual Studio / Code::Blocks / C build artifacts
+.vs/
+bin/
+obj/
+*.exe
+*.o
+*.depend
+*.layout
+*.bin
+
+# OS / Editor
+Thumbs.db
+.DS_Store
+.vscode/
